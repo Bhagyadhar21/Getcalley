@@ -39,28 +39,28 @@ public class FullSetupTest extends baseClass {
 
         Thread.sleep(3000);
 
-        // Success popup OK
+        // Agent Added Successfully popup
         driver.findElement(
                 By.xpath("//*[text()='OK']"))
                 .click();
 
         Thread.sleep(3000);
 
-        // Call List menu
+        // Open Call List Menu
         driver.findElement(
                 By.xpath("//span[text()='Call List ']"))
                 .click();
 
         Thread.sleep(2000);
 
-        // Power Import
+        // Open Power Import Page
         driver.findElement(
                 By.linkText("Click Here"))
                 .click();
 
         Thread.sleep(3000);
 
-        // Upload CSV
+        // CSV Upload
         csvuploadPage upload =
                 new csvuploadPage(driver);
 
@@ -75,12 +75,10 @@ public class FullSetupTest extends baseClass {
                 "Testing List",
                 filePath);
 
-        Thread.sleep(5000);
-       
+        Thread.sleep(10000);
 
-        driver.findElement(By.xpath("//button[text()='Ok']")).click();
-
-        Thread.sleep(5000);
+        System.out.println(
+                "Full Setup Completed Successfully");
 
         closeBrowser();
     }

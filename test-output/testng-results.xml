@@ -2,12 +2,12 @@
 <testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-06-10T21:47:10 IST" name="Default suite" finished-at="2026-06-10T21:48:32 IST" duration-ms="82107">
+  <suite started-at="2026-06-10T23:30:25 IST" name="Default suite" finished-at="2026-06-10T23:32:06 IST" duration-ms="101059">
     <groups>
     </groups>
-    <test started-at="2026-06-10T21:47:10 IST" name="Default test" finished-at="2026-06-10T21:48:32 IST" duration-ms="82107">
+    <test started-at="2026-06-10T23:30:25 IST" name="Default test" finished-at="2026-06-10T23:32:06 IST" duration-ms="101059">
       <class name="FullSetupTest.FullSetupTest">
-        <test-method signature="completeSetup()[pri:0, instance:FullSetupTest.FullSetupTest@47eaca72]" started-at="2026-06-10T21:47:10 IST" name="completeSetup" finished-at="2026-06-10T21:48:32 IST" duration-ms="82022" status="PASS">
+        <test-method signature="completeSetup()[pri:0, instance:FullSetupTest.FullSetupTest@47eaca72]" started-at="2026-06-10T23:30:25 IST" name="completeSetup" finished-at="2026-06-10T23:32:06 IST" duration-ms="100963" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- completeSetup -->
