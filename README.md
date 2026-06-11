@@ -8,6 +8,7 @@ The framework automates critical user workflows including login functionality, C
 
 ## Tech Stack
 
+
 * Java
 * Selenium WebDriver
 * TestNG
@@ -20,19 +21,30 @@ The framework automates critical user workflows including login functionality, C
 
 src/test/java
 ├── Pompages
-│ ├── LoginPage.java
-│ ├── CsvUploadPage.java
+
+│   ├── LoginPage.java
+
+│   └── CsvUploadPage.java
+
 │
 ├── TestCases
-│ ├── LoginTest.java
-│ ├── CsvUploadTest.java
+
+│   ├── LoginTest.java
+
+│   └── CsvUploadTest.java
 │
 ├── Utilities
-│ ├── BaseClass.java
-│ ├── ConfigReader.java
+
+
+│   ├── BaseClass.java
+
+│   └── ConfigReader.java
+
 │
 └── TestData
-├── sample.csv
+
+    └── sample.csv
+
 
 ## Features
 
