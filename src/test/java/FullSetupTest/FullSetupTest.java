@@ -24,7 +24,7 @@ public class FullSetupTest extends baseClass {
 
         login.login(
                 "bhagyadhar022@gmail.com",
-                "Lipulipu@21");
+                "********");
 
         Thread.sleep(3000);
 
